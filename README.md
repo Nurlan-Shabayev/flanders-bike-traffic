@@ -1,6 +1,6 @@
 # Flanders bike traffic forecast
 
-[![CI](https://github.com/USERNAME/flanders-bike-traffic/actions/workflows/ci.yml/badge.svg)](https://github.com/USERNAME/flanders-bike-traffic/actions/workflows/ci.yml)
+[![CI](https://github.com/nurlan-shabayev/flanders-bike-traffic/actions/workflows/ci.yml/badge.svg)](https://github.com/USERNAME/flanders-bike-traffic/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/model-LightGBM-2f6fb0)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)

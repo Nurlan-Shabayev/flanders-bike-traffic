@@ -1,0 +1,231 @@
+{
+  "split": {
+    "valid_start": "2024-06-15 23:00:00",
+    "test_start": "2025-04-26 06:00:00",
+    "n_train": 3954442,
+    "n_test": 1241346
+  },
+  "nowcast": {
+    "params": {
+      "num_leaves": 127,
+      "min_child_samples": 100
+    },
+    "n_estimators": 867,
+    "tuning": [
+      {
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "best_iter": 837,
+        "MAE": 5.321,
+        "RMSE": 19.398,
+        "R2": 0.8463,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 31,
+        "min_child_samples": 100,
+        "best_iter": 1154,
+        "MAE": 5.205,
+        "RMSE": 19.256,
+        "R2": 0.8485,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 20,
+        "best_iter": 887,
+        "MAE": 5.141,
+        "RMSE": 19.286,
+        "R2": 0.848,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 100,
+        "best_iter": 975,
+        "MAE": 5.083,
+        "RMSE": 19.15,
+        "R2": 0.8502,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 127,
+        "min_child_samples": 20,
+        "best_iter": 764,
+        "MAE": 5.04,
+        "RMSE": 19.167,
+        "R2": 0.8499,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 127,
+        "min_child_samples": 100,
+        "best_iter": 737,
+        "MAE": 5.027,
+        "RMSE": 19.127,
+        "R2": 0.8505,
+        "n": 1021942
+      }
+    ],
+    "test": {
+      "all": {
+        "MAE": 5.119,
+        "RMSE": 12.583,
+        "R2": 0.9338,
+        "n": 1241346
+      },
+      "seen_stations": {
+        "MAE": 5.205,
+        "RMSE": 12.766,
+        "R2": 0.934,
+        "n": 1193046
+      },
+      "stations_new_in_test": {
+        "MAE": 2.993,
+        "RMSE": 6.619,
+        "R2": 0.779,
+        "n": 48300
+      }
+    }
+  },
+  "planner": {
+    "params": {
+      "num_leaves": 127,
+      "min_child_samples": 100
+    },
+    "n_estimators": 958,
+    "tuning": [
+      {
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "best_iter": 1597,
+        "MAE": 7.122,
+        "RMSE": 24.353,
+        "R2": 0.7577,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 31,
+        "min_child_samples": 100,
+        "best_iter": 1861,
+        "MAE": 7.074,
+        "RMSE": 24.272,
+        "R2": 0.7593,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 20,
+        "best_iter": 1721,
+        "MAE": 6.999,
+        "RMSE": 24.335,
+        "R2": 0.7581,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 63,
+        "min_child_samples": 100,
+        "best_iter": 1091,
+        "MAE": 7.046,
+        "RMSE": 24.275,
+        "R2": 0.7593,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 127,
+        "min_child_samples": 20,
+        "best_iter": 721,
+        "MAE": 7.028,
+        "RMSE": 24.337,
+        "R2": 0.758,
+        "n": 1021942
+      },
+      {
+        "num_leaves": 127,
+        "min_child_samples": 100,
+        "best_iter": 815,
+        "MAE": 6.991,
+        "RMSE": 24.265,
+        "R2": 0.7595,
+        "n": 1021942
+      }
+    ],
+    "test": {
+      "all": {
+        "MAE": 7.435,
+        "RMSE": 18.745,
+        "R2": 0.8531,
+        "n": 1241346
+      },
+      "seen_stations": {
+        "MAE": 7.46,
+        "RMSE": 18.971,
+        "R2": 0.8543,
+        "n": 1193046
+      },
+      "stations_new_in_test": {
+        "MAE": 6.83,
+        "RMSE": 11.863,
+        "R2": 0.29,
+        "n": 48300
+      }
+    }
+  },
+  "baselines": {
+    "same_hour_last_week": {
+      "MAE": 9.636,
+      "RMSE": 25.851,
+      "R2": 0.7202,
+      "n": 1240623
+    },
+    "station_hour_profile": {
+      "MAE": 10.738,
+      "RMSE": 26.758,
+      "R2": 0.71,
+      "n": 1193046
+    }
+  },
+  "new_site": {
+    "folds": [
+      {
+        "MAE": 11.571,
+        "RMSE": 29.467,
+        "R2": 0.0506,
+        "n": 311864,
+        "mean_baseline_R2": -0.0354
+      },
+      {
+        "MAE": 17.424,
+        "RMSE": 41.733,
+        "R2": -0.0781,
+        "n": 311725,
+        "mean_baseline_R2": -0.0022
+      },
+      {
+        "MAE": 10.384,
+        "RMSE": 23.007,
+        "R2": 0.3099,
+        "n": 311689,
+        "mean_baseline_R2": -0.0252
+      },
+      {
+        "MAE": 14.346,
+        "RMSE": 42.426,
+        "R2": 0.369,
+        "n": 311746,
+        "mean_baseline_R2": -0.0039
+      },
+      {
+        "MAE": 18.38,
+        "RMSE": 55.867,
+        "R2": 0.0711,
+        "n": 311712,
+        "mean_baseline_R2": -0.007
+      }
+    ],
+    "R2_mean": 0.144,
+    "R2_sd": 0.168,
+    "MAE_mean": 14.42,
+    "MAE_sd": 3.13
+  }
+}

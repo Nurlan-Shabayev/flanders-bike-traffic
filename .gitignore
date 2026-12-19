@@ -1,0 +1,11 @@
+# raw and processed data are downloaded or rebuilt, never committed
+data/
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# os
+.DS_Store
